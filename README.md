@@ -2,6 +2,11 @@
 
 Bibliothèque Java commune pour valider des entités et orchestrer leur création, individuellement ou par lots.
 
+[Github repository](https://github.com/tiogars/core-java)
+[Issues](https://github.com/tiogars/core-java/issues)
+[Actions](https://github.com/tiogars/core-java/actions)
+[Pages](https://tiogars.github.io/core-java)
+
 ## Éléments disponibles
 
 | Élément | Objectif |
